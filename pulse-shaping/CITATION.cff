@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata in this file."
+type: software
+title: "CNN-assisted pulse shaping for skyrmion writing"
+authors:
+  - family-names: "Li"
+    given-names: "Xiang"
+  - family-names: "Pathapati"
+    given-names: "Avinash"
+  - family-names: "Liu"
+    given-names: "Yuefei"
+  - family-names: "Balatsky"
+    given-names: "Alexander V."
+abstract: >-
+  MATLAB code for simulation-labeled dataset preparation, convolutional
+  neural network classification, and LLG-verified pulse-shape optimization
+  for lower-energy skyrmion writing using structured optical fields.
+keywords:
+  - pulse shaping
+  - skyrmions
+  - convolutional neural networks
+  - magnetization dynamics
+  - MATLAB

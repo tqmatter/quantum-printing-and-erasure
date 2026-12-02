@@ -1,0 +1,23 @@
+# MATLAB temporary files
+*.asv
+*.m~
+*.tmp.mat
+*.tmp
+matlab_crash_dump*
+java.log.*
+
+# Files created by training, optimization, and Gaussian searches
+/surrogate_classifier.mat
+/results/
+/dataset_backups/
+
+# Keep the dataset and reference artifacts distributed with the paper
+!/dataset_real.mat
+!/reference/
+!/reference/surrogate_classifier.mat
+!/reference/gaussian_search.mat
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+Desktop.ini

@@ -1,0 +1,17 @@
+# Generated output; retain curated reference assets separately.
+outputs/
+results/
+llg_demo/Micromagnetic_Laser_Dynamics_*.mp4
+llg_demo/Micromagnetic_Laser_Dynamics_*.avi
+
+# MATLAB/editor temporary files.
+*.asv
+*.m~
+autosave/
+matlab_crash_dump*
+java.log.*
+
+# Operating-system metadata.
+.DS_Store
+Thumbs.db
+Desktop.ini
